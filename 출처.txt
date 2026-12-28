@@ -1,0 +1,37 @@
+만든이와 자료의 출처
+
+만든이: sabsadan
+  © 2026 sabsadan
+  아래에 적은 자료의 권리는 각 주인에게 있습니다.
+우리나라 시와 군의 모양: 통계청 통계지리정보서비스(SGIS)의 경계를 다듬은 admdongkor
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  https://github.com/vuski/admdongkor
+  구를 시로 합치고 모양을 단순하게 고쳤습니다.
+북한의 시와 군 모양: 유엔 인도주의업무조정국(OCHA) 행정 경계
+  CC BY-IGO
+  모양을 단순하게 고쳤습니다.
+세계의 나라 모양과 강줄기: Natural Earth
+  퍼블릭 도메인. 이웃 나라의 모양도 여기에서 가져왔습니다.
+나라 면적: world-countries (mledoze/countries)
+  ODbL 1.0
+  https://github.com/mledoze/countries
+국기 그림: flag-icons
+  MIT
+1인당 국민소득: 세계은행(World Bank), NY.GNP.PCAP.CD
+  CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+  2026-12-16에 고쳐진 자료입니다. 어림하여 적었습니다.
+나라 인구: 유엔 2026년 추계
+고장 인구: 행정안전부 2026년 11월 주민등록 인구
+독도: 외교부, 경상북도
+글꼴: Jua, Noto Sans KR
+  SIL Open Font License 1.1
+  제목의 "탐"과 "을"은 획을 새로 그렸습니다.
+효과음: 이 프로그램을 위해 새로 만들었습니다.
+프로그램 엔진: Godot Engine
+  MIT
+  https://godotengine.org/license
+실행에 쓰는 부품: Microsoft .NET
+  Microsoft .NET Library 사용 조건
+  https://dotnet.microsoft.com
+
+지도의 경계는 놀이를 위한 것으로 참고용입니다. 독도는 실제보다 훨씬 크게 그렸습니다.
